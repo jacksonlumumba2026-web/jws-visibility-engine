@@ -4,4 +4,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://YOUR-DOMAIN.co.ke/sitemap.xml
+Sitemap: https://jws-visibility-engine.vercel.app/sitemap.xml
