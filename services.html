@@ -9,6 +9,29 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/styles.css">
   <script type="module" src="/assets/main.js"></script>
+  <style>
+    .pricing-section{padding:76px 0;background:#f4f6fa;color:#142238}
+    .pricing-intro{max-width:680px;margin:0 auto 34px;text-align:center}
+    .pricing-intro p{color:#5d6878;line-height:1.7}
+    .pricing-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+    .price-card{background:#fff;border:1px solid #e1e6ed;border-radius:18px;padding:26px;box-shadow:0 12px 32px rgba(16,27,44,.06);display:flex;flex-direction:column}
+    .price-card.featured{border:2px solid #d5ad57;transform:translateY(-7px)}
+    .price-tag{font-size:.76rem;letter-spacing:.12em;font-weight:700;color:#9a762e}
+    .price-card h3{font-size:1.35rem;margin:12px 0 8px;color:#142238}
+    .price-amount{font-size:2rem;font-weight:800;letter-spacing:-.04em;color:#142238;margin:8px 0}
+    .price-amount small{font-size:.82rem;font-weight:500;letter-spacing:0;color:#657184}
+    .price-card p{color:#5d6878;line-height:1.6}
+    .price-card ul{padding-left:19px;color:#39475a;line-height:1.9;margin:12px 0 24px}
+    .price-card .btn{margin-top:auto;align-self:flex-start}
+    .price-addons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
+    .price-addon{background:#fff;border:1px solid #e1e6ed;border-radius:14px;padding:20px}
+    .price-addon strong{display:block;color:#142238;margin-bottom:5px}
+    .price-addon span{font-weight:800;color:#9a762e}
+    .pricing-note{max-width:850px;margin:24px auto 0;color:#657184;font-size:.9rem;line-height:1.65;text-align:center}
+    @media(max-width:850px){.pricing-grid{grid-template-columns:1fr 1fr}.price-card.featured{transform:none}}
+    @media(max-width:560px){.pricing-grid,.price-addons{grid-template-columns:1fr}.pricing-section{padding:54px 0}.price-card{padding:22px}}
+  </style>
+
 </head>
 <body>
   <div class="announcement"><span class="status-dot"></span> Helping Kenyan businesses build a stronger digital presence</div>
@@ -135,6 +158,71 @@
             <li>Review, launch and hand over access</li>
           </ul>
         </article>
+      </div>
+    </section>
+
+
+    <section class="pricing-section" id="pricing">
+      <div class="wrap">
+        <div class="pricing-intro">
+          <div class="eyebrow">STRAIGHTFORWARD PRICING</div>
+          <h2>Professional websites at <em>small-business prices.</em></h2>
+          <p>Choose a practical starting package. We confirm the final scope and price with you before work begins.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div class="price-tag">START SMALL</div>
+            <h3>One-page website</h3>
+            <div class="price-amount">KSh 5,000 <small>/ once-off</small></div>
+            <p>For a small business that needs a clean online introduction and a simple way for customers to reach it.</p>
+            <ul>
+              <li>One responsive page</li>
+              <li>Business details and services</li>
+              <li>WhatsApp contact button</li>
+              <li>Basic page title and description</li>
+            </ul>
+            <a class="btn btn-dark" href="/contact">Ask about this package <span>↗</span></a>
+          </article>
+          <article class="price-card featured">
+            <div class="price-tag">POPULAR FOR SMALL BUSINESSES</div>
+            <h3>Starter business website</h3>
+            <div class="price-amount">KSh 10,000 <small>/ once-off</small></div>
+            <p>A professional multi-page website for businesses ready to present their services clearly.</p>
+            <ul>
+              <li>Up to 4 pages</li>
+              <li>Mobile-friendly custom layout</li>
+              <li>WhatsApp and enquiry contact options</li>
+              <li>Google Maps embed where relevant</li>
+              <li>Basic technical SEO foundations</li>
+            </ul>
+            <a class="btn btn-dark" href="/contact">Choose Starter <span>↗</span></a>
+          </article>
+          <article class="price-card">
+            <div class="price-tag">MORE ROOM TO GROW</div>
+            <h3>Business Plus website</h3>
+            <div class="price-amount">KSh 15,000 <small>/ once-off</small></div>
+            <p>For a business that needs more room for its services, information and customer enquiries.</p>
+            <ul>
+              <li>Up to 6 pages</li>
+              <li>More detailed service sections</li>
+              <li>Contact form and WhatsApp link</li>
+              <li>Google Maps embed where relevant</li>
+              <li>Sitemap and Search Console setup guidance</li>
+            </ul>
+            <a class="btn btn-dark" href="/contact">Ask about Business Plus <span>↗</span></a>
+          </article>
+        </div>
+        <div class="pricing-intro" style="margin:48px auto 18px">
+          <div class="eyebrow">OPTIONAL SERVICES</div>
+          <h2>Build your online presence <em>step by step.</em></h2>
+        </div>
+        <div class="price-addons">
+          <div class="price-addon"><strong>Google Business Profile setup</strong><span>KSh 2,500 / once-off</span><p>Profile setup or assistance with accurate business details and website connection.</p></div>
+          <div class="price-addon"><strong>Search + AI discovery foundations</strong><span>KSh 3,500 / once-off</span><p>Technical crawlability, sitemap, robots.txt and relevant structured business information.</p></div>
+          <div class="price-addon"><strong>Website hosting</strong><span>From KSh 2,500 / year</span><p>Hosting setup and deployment on a suitable provider. Final price depends on provider costs and site requirements.</p></div>
+          <div class="price-addon"><strong>Hosting + basic maintenance</strong><span>From KSh 6,000 / year</span><p>Hosting plus agreed routine checks and small updates within a clearly defined scope.</p></div>
+        </div>
+        <p class="pricing-note">Prices are starting prices in Kenyan shillings. Domain registration and renewal, paid third-party services, business email, e-commerce, M-Pesa integration, extra pages and custom functionality are quoted separately where required. We agree the exact deliverables and any recurring charges before you pay. Search and AI readiness work improves technical clarity; it does not guarantee Google rankings, indexing or AI recommendations.</p>
       </div>
     </section>
 
